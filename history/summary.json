@@ -4,16 +4,16 @@
     "url": "https://cervenak.online",
     "icon": "https://icons.duckduckgo.com/ip3/cervenak.online.ico",
     "slug": "little-link",
-    "status": "up",
+    "status": "down",
     "uptime": "99.44%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.04%",
-    "time": 992,
-    "timeDay": 624,
-    "timeWeek": 642,
-    "timeMonth": 604,
+    "time": 954,
+    "timeDay": 670,
+    "timeWeek": 652,
+    "timeMonth": 608,
     "timeYear": 676,
     "dailyMinutesDown": {
       "2026-03-16": 638,
@@ -23,7 +23,8 @@
       "2026-05-14": 106,
       "2026-08-21": 485,
       "2026-08-24": 187,
-      "2026-09-18": 210
+      "2026-09-18": 210,
+      "2026-12-26": 1
     }
   },
   {
@@ -31,17 +32,17 @@
     "url": "$NAS",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "nas",
-    "status": "up",
+    "status": "down",
     "uptime": "99.15%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.30%",
-    "time": 1024,
-    "timeDay": 644,
-    "timeWeek": 707,
-    "timeMonth": 668,
-    "timeYear": 831,
+    "time": 1023,
+    "timeDay": 482,
+    "timeWeek": 658,
+    "timeMonth": 657,
+    "timeYear": 829,
     "dailyMinutesDown": {
       "2026-03-16": 828,
       "2026-03-15": 1440,
@@ -53,7 +54,8 @@
       "2026-04-23": 19,
       "2026-05-14": 106,
       "2026-08-21": 484,
-      "2026-08-24": 186
+      "2026-08-24": 186,
+      "2026-12-26": 1
     }
   },
   {
@@ -61,17 +63,17 @@
     "url": "$GIT",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "git",
-    "status": "up",
+    "status": "down",
     "uptime": "98.45%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.25%",
-    "time": 891,
-    "timeDay": 780,
-    "timeWeek": 795,
-    "timeMonth": 779,
-    "timeYear": 875,
+    "time": 894,
+    "timeDay": 1681,
+    "timeWeek": 1019,
+    "timeMonth": 837,
+    "timeYear": 879,
     "dailyMinutesDown": {
       "2026-03-16": 639,
       "2026-03-15": 1440,
@@ -88,7 +90,8 @@
       "2026-07-11": 1440,
       "2026-07-10": 1350,
       "2026-08-21": 483,
-      "2026-08-24": 185
+      "2026-08-24": 185,
+      "2026-12-26": 1
     }
   },
   {
@@ -96,17 +99,17 @@
     "url": "$NTFY",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ntfy",
-    "status": "up",
+    "status": "down",
     "uptime": "99.42%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.06%",
-    "time": 812,
-    "timeDay": 581,
-    "timeWeek": 672,
-    "timeMonth": 701,
-    "timeYear": 732,
+    "time": 818,
+    "timeDay": 1933,
+    "timeWeek": 999,
+    "timeMonth": 785,
+    "timeYear": 738,
     "dailyMinutesDown": {
       "2026-02-05": 45,
       "2026-03-16": 689,
@@ -115,7 +118,8 @@
       "2026-03-13": 534,
       "2026-05-14": 106,
       "2026-08-21": 482,
-      "2026-08-24": 184
+      "2026-08-24": 184,
+      "2026-12-26": 1
     }
   },
   {
@@ -123,17 +127,17 @@
     "url": "$VAULTWARDEN",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "vaultwarden",
-    "status": "up",
+    "status": "down",
     "uptime": "98.77%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.29%",
-    "time": 914,
-    "timeDay": 751,
-    "timeWeek": 789,
-    "timeMonth": 755,
-    "timeYear": 842,
+    "time": 881,
+    "timeDay": 1887,
+    "timeWeek": 1068,
+    "timeMonth": 828,
+    "timeYear": 848,
     "dailyMinutesDown": {
       "2026-03-16": 690,
       "2026-03-15": 1440,
@@ -150,7 +154,8 @@
       "2026-07-10": 1350,
       "2026-08-21": 481,
       "2026-08-24": 182,
-      "2026-10-23": 40
+      "2026-10-23": 40,
+      "2026-12-26": 0
     }
   }
 ]
